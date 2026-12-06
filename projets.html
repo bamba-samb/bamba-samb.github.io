@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projets · Serigne Bamba Samb</title>
+  <meta name="description" content="Études et projets d'analyse de données de Serigne Bamba Samb : panel UEMOA, matrice de comptabilité sociale, pauvreté en Ouganda, fragmentation ethnolinguistique.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">Serigne Bamba Samb</a>
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a class="active" href="projets.html">Projets</a>
+      <a href="cv.pdf">CV</a>
+      <button class="theme-btn" id="theme-btn" aria-label="Changer de thème">☾</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="page-head">
+    <h1>Projets</h1>
+    <p>Chaque projet est présenté comme une étude : une question, des données, une méthode. Le code est disponible sur GitHub.</p>
+  </div>
+
+  <section>
+    <div class="cards">
+
+      <a class="card reveal" href="https://github.com/bamba-samb/uemoa-regimes-change" target="_blank" rel="noopener">
+        <span class="meta">Stage · Stata</span>
+        <h3>Régimes de change UEMOA et hors zone CFA</h3>
+        <p>Effets d'un régime de change fixe ou flexible sur l'inflation et la croissance dans un panel de pays africains.</p>
+        <dl>
+          <dt>Données : </dt><dd>panel de 16 pays, 1980-2023, sources multiples</dd>
+          <dt>Méthode : </dt><dd>effets fixes, variables instrumentales, tests de Hausman et de Chow, bootstrap</dd>
+        </dl>
+        <span class="more">Voir le dépôt</span>
+      </a>
+
+      <a class="card reveal" href="https://github.com/bamba-samb/matrice-comptabilite-sociale-france" target="_blank" rel="noopener">
+        <span class="meta">Licence 3 · Comptabilité nationale</span>
+        <h3>Matrice de comptabilité sociale de la France</h3>
+        <p>Construction d'une matrice de comptabilité sociale de la France pour décrire les flux entre agents de l'économie.</p>
+        <dl>
+          <dt>Données : </dt><dd>comptes nationaux de la France</dd>
+          <dt>Méthode : </dt><dd>construction et équilibrage de la matrice</dd>
+        </dl>
+        <span class="more">Voir le dépôt</span>
+      </a>
+
+      <a class="card reveal" href="https://github.com/bamba-samb/pauvrete-ouganda" target="_blank" rel="noopener">
+        <span class="meta">Projet académique · R</span>
+        <h3>Analyse de la pauvreté en Ouganda</h3>
+        <p>Analyse statistique de la pauvreté en Ouganda réalisée sous R Studio.</p>
+        <dl>
+          <dt>Données : </dt><dd>à compléter (enquête utilisée)</dd>
+          <dt>Méthode : </dt><dd>statistiques descriptives et inférentielles sous R</dd>
+        </dl>
+        <span class="more">Voir le dépôt</span>
+      </a>
+
+      <a class="card reveal" href="https://github.com/bamba-samb/fragmentation-croissance" target="_blank" rel="noopener">
+        <span class="meta">Projet académique · Croissance</span>
+        <h3>Fragmentation ethnolinguistique et croissance</h3>
+        <p>Impact de la fragmentation ethnolinguistique sur la croissance économique.</p>
+        <dl>
+          <dt>Données : </dt><dd>à compléter</dd>
+          <dt>Méthode : </dt><dd>à compléter</dd>
+        </dl>
+        <span class="more">Voir le dépôt</span>
+      </a>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><strong>Serigne Bamba Samb</strong><br>Clermont-Ferrand, France</div>
+    <div>
+      <a href="index.html">Accueil</a>
+      <a href="cv.pdf">CV</a>
+      <a href="mailto:bambasamb18@gmail.com">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
